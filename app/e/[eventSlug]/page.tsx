@@ -1,0 +1,1 @@
+import{notFound}from"next/navigation";import EventTracker from"@/components/EventTracker";export function generateStaticParams(){return[{eventSlug:"novacon-2027"}]}export default async function Page({params}:{params:Promise<{eventSlug:string}>}){const{eventSlug}=await params;if(eventSlug!=="novacon-2027")notFound();return <EventTracker/>}

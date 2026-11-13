@@ -1,0 +1,1 @@
+import Link from"next/link";export default function NotFound(){return <main className="notFound"><p className="eyebrow">Off the map</p><h1>This experience does not exist.</h1><Link className="primary" href="/e/novacon-2027">Open the guide</Link></main>}
